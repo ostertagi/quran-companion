@@ -145,6 +145,10 @@ The application can be downloaded in any of the available packages (snap, flatpa
  </a>
 </p>
 
+#### Android
+
+There is no released package yet. See [mobile/README.md](mobile/README.md) to build the Android application.
+
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 <a name="compilation"></a>
