@@ -1,0 +1,10 @@
+<!-- Only the data of the user is backed up. Everything else can be downloaded
+     or installed again, and exceeds the size limit of backups. -->
+<data-extraction-rules>
+    <cloud-backup>
+        <include domain="file" path="bookmarks.db"/>
+    </cloud-backup>
+    <device-transfer>
+        <include domain="file" path="bookmarks.db"/>
+    </device-transfer>
+</data-extraction-rules>

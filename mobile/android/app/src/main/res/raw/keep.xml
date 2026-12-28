@@ -1,0 +1,4 @@
+<!-- These icons are only looked up by name, so the resource shrinker would
+     remove them from the release build. -->
+<resources xmlns:tools="http://schemas.android.com/tools"
+    tools:keep="@drawable/ic_notification,@drawable/audio_service_*"/>

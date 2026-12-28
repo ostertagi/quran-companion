@@ -184,6 +184,7 @@ cmake --build .
 │   ├── windows/                      Windows distribution/installer related files.
 │   └── xdg/                          Linux desktop integration (XDG desktop files, icons, metainfo, etc.).
 ├── docs/                             Documentation tooling (Doxygen config lives here).
+├── mobile/                           Android application, written in Flutter (see mobile/README.md).
 ├── resources/                        Bundled resources compiled into the binary via Qt resource system (.qrc).
 │   ├── dark/                         Dark theme assets (images/stylesheets).
 │   ├── light/                        Light/Sepia theme assets (images/stylesheets).

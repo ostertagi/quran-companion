@@ -1,0 +1,4 @@
+<!-- The equivalent of data_extraction_rules.xml before Android 12. -->
+<full-backup-content>
+    <include domain="file" path="bookmarks.db"/>
+</full-backup-content>
